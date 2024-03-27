@@ -1,14 +1,6 @@
-* 27.03.2024
-> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa# ssa## aaa
-# a
-## a
-# sometime i ----
-# but---
-### aaa
+I record my daily action.
+## 28.03.2024
 
-***
-> aaa
-***
+## 29.03.2024
 
-
-***
+## 30.03.2024
